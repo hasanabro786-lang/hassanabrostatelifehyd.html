@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gallery | State Life Insurance</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f8fd;
+    color:#17365d;
+}
+
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar{
+    min-height:78px;
+    background:linear-gradient(135deg,#052f68,#0867cf);
+    box-shadow:0 6px 25px rgba(0,0,0,.15);
+    padding:8px 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar-brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff !important;
+    font-weight:700;
+}
+
+.navbar-brand img{
+    width:52px;
+    height:52px;
+    background:#fff;
+    padding:4px;
+    border-radius:50%;
+    object-fit:contain;
+}
+
+.brand-text{
+    line-height:1.1;
+}
+
+.brand-text small{
+    display:block;
+    font-size:9px;
+    font-weight:400;
+    letter-spacing:1px;
+    margin-top:3px;
+}
+
+.navbar-nav{
+    gap:5px;
+}
+
+.nav-link{
+    color:#fff !important;
+    font-size:14px;
+    font-weight:600;
+    padding:11px 15px !important;
+    border-radius:7px;
+    transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    background:rgba(255,255,255,.15);
+    color:#ffd35c !important;
+}
+
+.whatsapp-btn{
+    background:#25d366;
+    color:#fff !important;
+    border-radius:50px;
+    padding:10px 18px !important;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d;
+}
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.gallery-banner{
+    min-height:370px;
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(3,47,105,.94),
+        rgba(0,94,195,.86)
+    ),
+    url("images/gallery-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+}
+
+.gallery-banner::before{
+    content:"";
+    position:absolute;
+
+    width:430px;
+    height:430px;
+
+    border:1px solid rgba(255,255,255,.13);
+
+    border-radius:50%;
+
+    top:-230px;
+    right:-100px;
+}
+
+.gallery-banner::after{
+    content:"";
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    border:1px solid rgba(255,211,92,.15);
+
+    border-radius:50%;
+
+    bottom:-200px;
+    left:-100px;
+}
+
+.banner-content{
+    position:relative;
+    z-index:2;
+
+    color:#fff;
+
+    padding:50px 15px;
+}
+
+.banner-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    color:#ffd35c;
+
+    font-size:12px;
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    padding:9px 18px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:50px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(8px);
+}
+
+.gallery-banner h1{
+    font-size:56px;
+    font-weight:800;
+    margin:18px 0 10px;
+}
+
+.gallery-banner h1 span{
+    color:#ffd35c;
+}
+
+.gallery-banner p{
+    color:#e4f0ff;
+    font-size:18px;
+}
+
+
+/* ========================= */
+/* GALLERY SECTION */
+/* ========================= */
+
+.gallery-section{
+    padding:85px 20px;
+
+    background:
+    linear-gradient(
+        180deg,
+        #f4f9ff,
+        #ffffff
+    );
+}
+
+
+/* ========================= */
+/* HEADING */
+/* ========================= */
+
+.section-heading{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.small-title{
+    color:#c79b32;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.section-heading h2{
+    color:#07336b;
+    font-size:40px;
+    font-weight:700;
+
+    margin:12px 0;
+}
+
+.section-heading h2 span{
+    color:#c79b32;
+}
+
+.section-heading p{
+    color:#718196;
+    font-size:15px;
+}
+
+
+/* ========================= */
+/* FILTER BUTTONS */
+/* ========================= */
+
+.gallery-filter{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:45px;
+}
+
+.filter-btn{
+    border:none;
+
+    padding:11px 22px;
+
+    border-radius:50px;
+
+    background:#fff;
+
+    color:#07336b;
+
+    font-size:13px;
+    font-weight:700;
+
+    box-shadow:0 5px 18px rgba(0,40,90,.08);
+
+    transition:.3s;
+
+    cursor:pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active{
+    background:
+    linear-gradient(
+        135deg,
+        #07336b,
+        #0874dc
+    );
+
+    color:#fff;
+
+    transform:translateY(-2px);
+}
+
+
+/* ========================= */
+/* GALLERY CARD */
+/* ========================= */
+
+.gallery-item{
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:#fff;
+
+    box-shadow:0 10px 30px rgba(0,40,90,.10);
+
+    height:280px;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.gallery-item:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 45px rgba(0,50,110,.20);
+}
+
+
+/* IMAGE */
+
+.gallery-item img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.6s ease;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.10);
+}
+
+
+/* ========================= */
+/* OVERLAY */
+/* ========================= */
+
+.gallery-overlay{
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-end;
+
+    text-align:center;
+
+    padding:25px;
+
+    background:
+    linear-gradient(
+        to top,
+        rgba(2,30,65,.92),
+        rgba(2,30,65,.15),
+        transparent
+    );
+
+    opacity:0;
+
+    transition:.4s;
+}
+
+.gallery-item:hover .gallery-overlay{
+    opacity:1;
+}
+
+
+/* ICON */
+
+.view-icon{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:#d5a536;
+
+    color:#07336b;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:19px;
+
+    margin-bottom:12px;
+
+    transform:translateY(20px);
+
+    transition:.4s;
+}
+
+.gallery-item:hover .view-icon{
+    transform:translateY(0);
+}
+
+
+/* TITLE */
+
+.gallery-overlay h3{
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    margin-bottom:4px;
+
+    transform:translateY(20px);
+
+    transition:.45s;
+}
+
+.gallery-item:hover h3{
+    transform:translateY(0);
+}
+
+.gallery-overlay p{
+    color:#dcecff;
+
+    font-size:12px;
+
+    margin:0;
+
+    transform:translateY(20px);
+
+    transition:.5s;
+}
+
+.gallery-item:hover p{
+    transform:translateY(0);
+}
+
+
+/* ========================= */
+/* CTA */
+/* ========================= */
+
+.gallery-cta{
+    margin-top:70px;
+
+    padding:65px 25px;
+
+    text-align:center;
+
+    border-radius:28px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #052d62,
+        #0870d5
+    );
+
+    color:#fff;
+
+    box-shadow:
+    0 20px 45px rgba(0,50,110,.18);
+}
+
+.gallery-cta h2{
+    font-size:36px;
+    font-weight:700;
+
+    margin-bottom:12px;
+}
+
+.gallery-cta h2 span{
+    color:#ffd35c;
+}
+
+.gallery-cta p{
+    color:#dcecff;
+    margin-bottom:25px;
+}
+
+.cta-btn{
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#fff;
+
+    color:#07336b;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.35s;
+}
+
+.cta-btn:hover{
+    background:#ffd35c;
+
+    color:#07336b;
+
+    transform:translateY(-3px);
+}
+
+
+/* ========================= */
+/* LIGHTBOX */
+/* ========================= */
+
+.lightbox{
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,18,42,.94);
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    z-index:9999;
+
+    padding:30px;
+}
+
+.lightbox.active{
+    display:flex;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:82vh;
+
+
+    border-radius:12px;
+
+    box-shadow:0 20px 70px rgba(0,0,0,.5);
+}
+
+.close-lightbox{
+    position:absolute;
+
+    top:25px;
+    right:35px;
+
+    width:48px;
+    height:48px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#fff;
+
+    color:#07336b;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.close-lightbox:hover{
+    background:#d5a536;
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.main-footer{
+    background:#031d40;
+
+    color:#fff;
+
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+.footer-logo img{
+    width:65px;
+    height:65px;
+
+    background:#fff;
+
+    padding:5px;
+
+    border-radius:50%;
+
+    object-fit:contain;
+
+    margin-bottom:12px;
+}
+
+.main-footer h4{
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.main-footer p{
+    color:#9eb6d1;
+    font-size:13px;
+}
+
+.footer-line{
+    width:80px;
+    height:2px;
+
+    background:#d5a536;
+
+    margin:20px auto;
+}
+
+.main-footer small{
+    color:#8299b3;
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .gallery-banner{
+        min-height:320px;
+    }
+
+    .gallery-banner h1{
+        font-size:42px;
+    }
+
+    .gallery-banner p{
+        font-size:16px;
+    }
+
+    .section-heading h2{
+        font-size:32px;
+    }
+
+    .gallery-item{
+        height:250px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .gallery-banner h1{
+        font-size:35px;
+    }
+
+    .gallery-section{
+        padding:65px 15px;
+    }
+
+    .gallery-item{
+        height:230px;
+    }
+
+    .gallery-cta h2{
+        font-size:28px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<nav class="navbar navbar-expand-lg">
+
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">
+
+            <img src="./Pictures/logo.png.jpg"
+                 alt="State Life Logo">
+
+            <div class="brand-text">
+
+                STATE LIFE
+
+                <small>
+                    INSURANCE CORPORATION
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse"
+             id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="index.html">
+                        HOME
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="about.html">
+                        ABOUT
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="plans.html">
+                        PLANS
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="services.html">
+                        SERVICES
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       href="gallery.html">
+                        GALLERY
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="contact.html">
+                        CONTACT
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+
+                    <a class="nav-link whatsapp-btn"
+                       href="https://wa.me/923001234567"
+                       target="_blank">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section class="gallery-banner">
+
+    <div class="banner-content">
+
+        <div class="banner-badge">
+
+            <i class="fa-solid fa-images"></i>
+
+            STATE LIFE INSURANCE
+
+        </div>
+
+        <h1>
+            Our <span>Gallery</span>
+        </h1>
+
+        <p>
+            Moments, Events & Achievements
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- GALLERY -->
+<!-- ========================= -->
+
+<section class="gallery-section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="small-title">
+                OUR JOURNEY
+            </span>
+
+            <h2>
+                Moments & <span>Memories</span>
+            </h2>
+
+            <p>
+                Explore our office, team, events,
+                achievements and memorable moments.
+            </p>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="gallery-filter">
+
+            <button class="filter-btn active"
+                    onclick="filterGallery('all',this)">
+                All
+            </button>
+
+            <button class="filter-btn"
+                    onclick="filterGallery('office',this)">
+                Office
+            </button>
+
+            <button class="filter-btn"
+                    onclick="filterGallery('team',this)">
+                Team
+            </button>
+
+            <button class="filter-btn"
+                    onclick="filterGallery('events',this)">
+                Events
+            </button>
+
+            <button class="filter-btn"
+                    onclick="filterGallery('awards',this)">
+                Awards
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+
+        <div class="row g-4">
+
+
+            <!-- OFFICE -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="office">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/WhatsApp Image 2026-08-19 at 5.13.13 PM.jpeg"
+                         alt="State Life Office">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Our Office
+                        </h3>
+
+                        <p>
+                            Professional Working Environment
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TEAM -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="team">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/event.jpeg">
+                
+                         alt="State Life Team">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Our Team
+                        </h3>
+
+                        <p>
+                            Together We Achieve More
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENTS -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="events">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/WhatsApp Image 2026-08-19 at 4.52.13 PM (1).jpeg"
+                         alt="Business Meeting">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Business Meeting
+                        </h3>
+
+                        <p>
+                            Professional Meetings & Conferences
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- AWARDS -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="awards">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/16bffa57-4bc4-429b-a014-582a5ba05563 (1).png"
+                         alt="Awards Ceremony">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Awards & Recognition
+                        </h3>
+
+                        <p>
+                            Celebrating Excellence
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENTS -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="events">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/Team2.jpeg"
+                         alt="State Life Event">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Special Events
+                        </h3>
+
+                        <p>
+                            Memorable Moments
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TEAM -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="team">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/training.jpg"
+                         alt="Training Session">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Training Session
+                        </h3>
+
+                        <p>
+                            Learning & Development
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- AWARDS -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="awards">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/IMG-20260820-WA0036.jpg"
+                         alt="Achievement">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Achievements
+                        </h3>
+
+                        <p>
+                            Success & Performance
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- EVENTS -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="events">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/WhatsApp Image 2026-08-12 at 7.02.48 PM.jpeg"
+                         alt="Team Activity">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Team Activities
+                        </h3>
+
+                        <p>
+                            Building Stronger Teams
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- OFFICE -->
+
+            <div class="col-lg-4 col-md-6 gallery-box"
+                 data-category="office">
+
+                <div class="gallery-item"
+                     onclick="openLightbox(this)">
+
+                    <img src="./Pictures/WhatsApp Image 2026-08-18 at 9.31.42 PM.jpeg">
+
+                    <div class="gallery-overlay">
+
+                        <div class="view-icon">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+
+                        <h3>
+                            Client Meeting
+                        </h3>
+
+                        <p>
+                            Serving Our Customers
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- CTA -->
+
+        <div class="gallery-cta">
+
+            <h2>
+                Building a <span>Secure Future</span>
+            </h2>
+
+            <p>
+                Every achievement is a step towards
+                a stronger and brighter tomorrow.
+            </p>
+
+            <a href="contact.html"
+               class="cta-btn">
+
+                Contact Us
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- LIGHTBOX -->
+<!-- ========================= -->
+
+<div class="lightbox"
+     id="lightbox">
+
+    <button class="close-lightbox"
+            onclick="closeLightbox()">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+    <img id="lightboxImage"
+         src=""
+         alt="Gallery Image">
+
+</div>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer class="main-footer">
+
+    <div class="footer-logo">
+
+        <img src="./Pictures/logo.png.jpg"
+             alt="State Life Logo">
+
+    </div>
+
+    <h4>
+        STATE LIFE INSURANCE
+    </h4>
+
+    <p>
+        Protecting lives. Securing futures.
+    </p>
+
+    <div class="footer-line"></div>
+
+    <small>
+        © 2026 State Life Insurance Corporation of Pakistan.
+        All Rights Reserved.
+    </small>
+
+</footer>
+
+
+<!-- ========================= -->
+<!-- JAVASCRIPT -->
+<!-- ========================= -->
+
+<script>
+
+function filterGallery(category,button){
+
+    const items =
+        document.querySelectorAll(".gallery-box");
+
+    const buttons =
+        document.querySelectorAll(".filter-btn");
+
+
+    buttons.forEach(btn=>{
+        btn.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+
+    items.forEach(item=>{
+
+        if(
+            category === "all" ||
+            item.dataset.category === category
+        ){
+
+            item.style.display = "block";
+
+        }else{
+
+            item.style.display = "none";
+
+        }
+
+    });
+
+}
+
+
+function openLightbox(element){
+
+    const image =
+        element.querySelector("img");
+
+    const lightbox =
+        document.getElementById("lightbox");
+
+    const lightboxImage =
+        document.getElementById("lightboxImage");
+
+
+    lightboxImage.src = image.src;
+
+    lightbox.classList.add("active");
+
+}
+
+
+function closeLightbox(){
+
+    document
+    .getElementById("lightbox")
+    .classList.remove("active");
+
+}
+
+
+/* Close by clicking background */
+
+document
+.getElementById("lightbox")
+.addEventListener("click",function(e){
+
+    if(e.target === this){
+
+        closeLightbox();
+
+    }
+
+});
+
+
+/* Close with ESC */
+
+document.addEventListener("keydown",function(e){
+
+    if(e.key === "Escape"){
+
+        closeLightbox();
+
+    }
+
+});
+
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

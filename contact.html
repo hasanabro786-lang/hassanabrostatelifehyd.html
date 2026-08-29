@@ -1,0 +1,1711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | State Life Insurance</title>
+
+    <!-- =========================
+         BOOTSTRAP
+    ========================== -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+
+    <!-- =========================
+         FONT AWESOME
+    ========================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <style>
+
+        /* =====================================================
+           GLOBAL
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8fc;
+            color: #24344d;
+        }
+
+
+        /* =====================================================
+           NAVBAR
+        ===================================================== */
+
+        .navbar {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #032b63,
+                    #0867cf
+                );
+
+            min-height: 80px;
+
+            padding: 7px 0;
+
+            box-shadow:
+                0 5px 20px rgba(0, 0, 0, 0.16);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 9999;
+        }
+
+
+        /* =====================================================
+           LOGO
+        ===================================================== */
+
+        .navbar-brand {
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 0;
+
+            margin: 0;
+
+            line-height: 0;
+        }
+
+
+        .only-logo {
+
+            width: 67px;
+
+            height: 67px;
+
+            object-fit: contain;
+
+            object-position: center;
+
+            display: block;
+
+            padding: 0;
+
+            margin: 0;
+
+            background: transparent;
+
+            border: none;
+
+            outline: none;
+
+            transition:
+                transform .35s ease,
+                filter .35s ease;
+        }
+
+
+        .navbar-brand:hover .only-logo {
+
+            transform: scale(1.08);
+
+            filter:
+                drop-shadow(
+                    0 5px 10px
+                    rgba(0, 0, 0, .25)
+                );
+        }
+
+
+        /* =====================================================
+           NAV LINKS
+        ===================================================== */
+
+        .navbar-nav {
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 5px;
+        }
+
+
+        .navbar .nav-link {
+
+            color: #ffffff !important;
+
+            font-size: 14px;
+
+            font-weight: 600;
+
+            letter-spacing: .3px;
+
+            padding:
+                11px 15px !important;
+
+            border-radius: 8px;
+
+            transition: all .3s ease;
+        }
+
+
+        .navbar .nav-link:hover {
+
+            color: #ffd35c !important;
+
+            background:
+                rgba(255,255,255,.10);
+
+            transform:
+                translateY(-1px);
+        }
+
+
+        .navbar .nav-link.active {
+
+            color: #ffd35c !important;
+
+            background:
+                rgba(255,255,255,.12);
+        }
+
+
+        /* =====================================================
+           WHATSAPP NAVBAR BUTTON
+        ===================================================== */
+
+        .whatsapp-nav-btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 8px;
+
+            padding:
+                10px 18px;
+
+            background: #25D366;
+
+            color: #ffffff !important;
+
+            border-radius: 50px;
+
+            text-decoration: none;
+
+            font-size: 14px;
+
+            font-weight: 700;
+
+            box-shadow:
+                0 5px 15px
+                rgba(37,211,102,.25);
+
+            transition:
+                all .3s ease;
+        }
+
+
+        .whatsapp-nav-btn i {
+
+            font-size: 18px;
+        }
+
+
+        .whatsapp-nav-btn:hover {
+
+            background: #1ebe5d;
+
+            color: #ffffff !important;
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 8px 22px
+                rgba(37,211,102,.35);
+        }
+
+
+        /* =====================================================
+           MOBILE TOGGLER
+        ===================================================== */
+
+        .navbar-toggler {
+
+            border:
+                1px solid
+                rgba(255,255,255,.5);
+
+            padding: 7px 10px;
+
+            border-radius: 8px;
+        }
+
+
+        .navbar-toggler:focus {
+
+            box-shadow: none;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .contact-hero {
+
+            min-height: 360px;
+
+            background:
+
+                linear-gradient(
+                    rgba(0,55,120,.88),
+                    rgba(0,55,120,.88)
+                ),
+
+                url("images/contact-banner.jpg");
+
+            background-size: cover;
+
+            background-position: center;
+
+            display: flex;
+
+            align-items: center;
+
+            text-align: center;
+
+            color: #ffffff;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .contact-hero::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 250px;
+
+            height: 250px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(213,165,54,.12);
+
+            right: -80px;
+
+            bottom: -100px;
+        }
+
+
+        .contact-hero h1 {
+
+            font-size: 56px;
+
+            font-weight: 800;
+
+            margin-bottom: 15px;
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        .contact-hero h1 span {
+
+            color: #d8aa3d;
+        }
+
+
+        .contact-hero p {
+
+            font-size: 19px;
+
+            max-width: 700px;
+
+            margin: auto;
+
+            line-height: 1.7;
+
+            color: #e8f2ff;
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        /* =====================================================
+           MAIN CONTACT SECTION
+        ===================================================== */
+
+        .contact-section {
+
+            padding: 85px 0;
+        }
+
+
+        /* =====================================================
+           SECTION TITLE
+        ===================================================== */
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 55px;
+        }
+
+
+        .section-title span {
+
+            color: #d5a536;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+        }
+
+
+        .section-title h2 {
+
+            color: #073568;
+
+            font-size: 40px;
+
+            font-weight: 800;
+
+            margin-top: 10px;
+        }
+
+
+        .section-title p {
+
+            color: #68778c;
+
+            margin-top: 10px;
+        }
+
+
+        /* =====================================================
+           CONTACT CARDS
+        ===================================================== */
+
+        .contact-card {
+
+            background: #ffffff;
+
+            padding: 35px 22px;
+
+            text-align: center;
+
+            border-radius: 20px;
+
+            height: 100%;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,.08);
+
+            border:
+                1px solid
+                #edf1f6;
+
+            transition:
+                transform .35s ease,
+                box-shadow .35s ease;
+        }
+
+
+        .contact-card:hover {
+
+            transform:
+                translateY(-10px);
+
+            box-shadow:
+                0 20px 45px
+                rgba(0,70,150,.18);
+        }
+
+
+        /* =====================================================
+           CONTACT ICON
+        ===================================================== */
+
+        .contact-icon {
+
+            width: 72px;
+
+            height: 72px;
+
+            margin:
+                0 auto 20px;
+
+            border-radius: 50%;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #0874df,
+                    #003b7a
+                );
+
+            color: #ffffff;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 28px;
+
+            box-shadow:
+                0 8px 20px
+                rgba(0,80,170,.25);
+
+            transition: .35s;
+        }
+
+
+        .contact-card:hover .contact-icon {
+
+            transform:
+                rotateY(180deg);
+        }
+
+
+        .contact-card h4 {
+
+            color: #073568;
+
+            font-weight: 700;
+
+            margin-bottom: 10px;
+        }
+
+
+        .contact-card p {
+
+            color: #6c7888;
+
+            line-height: 1.7;
+
+            margin-bottom: 0;
+        }
+
+
+        /* =====================================================
+           WHATSAPP CARD BUTTON
+        ===================================================== */
+
+        .whatsapp-contact {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            margin-top: 15px;
+
+            padding:
+                11px 22px;
+
+            border-radius: 50px;
+
+            background: #25D366;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-weight: 700;
+
+            transition: .3s;
+        }
+
+
+        .whatsapp-contact:hover {
+
+            background: #1ebe5d;
+
+            color: #ffffff;
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 7px 18px
+                rgba(37,211,102,.3);
+        }
+
+
+        /* =====================================================
+           FORM BOX
+        ===================================================== */
+
+        .contact-form-box {
+
+            background: #ffffff;
+
+            padding: 42px;
+
+            border-radius: 22px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,.08);
+
+            border:
+                1px solid
+                #edf1f6;
+        }
+
+
+        .contact-form-box h3 {
+
+            color: #073568;
+
+            font-weight: 800;
+
+            margin-bottom: 28px;
+        }
+
+
+        /* =====================================================
+           FORM
+        ===================================================== */
+
+        .form-label {
+
+            font-weight: 600;
+
+            color: #334b68;
+
+            margin-bottom: 7px;
+        }
+
+
+        .form-control,
+        .form-select {
+
+            min-height: 52px;
+
+            border:
+                1px solid
+                #dce4ee;
+
+            border-radius: 10px;
+
+            padding:
+                12px 15px;
+
+            transition: .3s;
+        }
+
+
+        textarea.form-control {
+
+            min-height: 145px;
+
+            resize: vertical;
+        }
+
+
+        .form-control:focus,
+        .form-select:focus {
+
+            border-color:
+                #0874df;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(8,116,223,.12);
+        }
+
+
+        /* =====================================================
+           SEND BUTTON
+        ===================================================== */
+
+        .send-btn {
+
+            border: none;
+
+            padding:
+                13px 32px;
+
+            border-radius: 50px;
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #0874df,
+                    #003b7a
+                );
+
+            color: #ffffff;
+
+            font-weight: 700;
+
+            transition: .3s;
+        }
+
+
+        .send-btn:hover {
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 8px 20px
+                rgba(0,70,150,.25);
+        }
+
+
+        /* =====================================================
+           OFFICE INFORMATION
+        ===================================================== */
+
+        .office-box {
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #003b7a,
+                    #0867cf
+                );
+
+            color: #ffffff;
+
+            padding: 42px;
+
+            border-radius: 22px;
+
+            height: 100%;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,55,120,.20);
+        }
+
+
+        .office-box h3 {
+
+            font-weight: 800;
+
+            margin-bottom: 30px;
+        }
+
+
+        .office-item {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 15px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .office-item i {
+
+            width: 43px;
+
+            height: 43px;
+
+            flex-shrink: 0;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,.15);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color: #ffd35c;
+        }
+
+
+        .office-item h6 {
+
+            margin-bottom: 4px;
+
+            font-weight: 700;
+        }
+
+
+        .office-item p {
+
+            margin: 0;
+
+            color: #dcecff;
+
+            line-height: 1.6;
+        }
+
+
+        /* =====================================================
+           MAP
+        ===================================================== */
+
+        .map-box {
+
+            margin-top: 60px;
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            height: 350px;
+
+            box-shadow:
+                0 12px 35px
+                rgba(0,0,0,.10);
+        }
+
+
+        .map-box iframe {
+
+            width: 100%;
+
+            height: 100%;
+
+            border: 0;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            background: #032b63;
+
+            color: #ffffff;
+
+            padding: 35px 0;
+
+            text-align: center;
+        }
+
+
+        footer h5 {
+
+            font-weight: 700;
+
+            margin-bottom: 8px;
+        }
+
+
+        footer p {
+
+            margin: 0;
+
+            color: #dcecff;
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 991px) {
+
+            .navbar {
+
+                padding:
+                    7px 15px;
+            }
+
+
+            .navbar-nav {
+
+                margin-top: 15px;
+
+                padding: 12px;
+
+                background:
+                    #063b7b;
+
+                border-radius: 12px;
+            }
+
+
+            .whatsapp-nav-btn {
+
+                margin-top: 8px;
+
+                width: 100%;
+            }
+
+
+            .contact-hero h1 {
+
+                font-size: 44px;
+            }
+
+        }
+
+
+        @media (max-width: 576px) {
+
+            .only-logo {
+
+                width: 55px;
+
+                height: 55px;
+            }
+
+
+            .navbar {
+
+                min-height: 68px;
+            }
+
+
+            .contact-hero {
+
+                min-height: 290px;
+
+                padding: 50px 15px;
+            }
+
+
+            .contact-hero h1 {
+
+                font-size: 35px;
+            }
+
+
+            .contact-hero p {
+
+                font-size: 16px;
+            }
+
+
+            .contact-section {
+
+                padding: 55px 0;
+            }
+
+
+            .section-title h2 {
+
+                font-size: 30px;
+            }
+
+
+            .contact-form-box,
+            .office-box {
+
+                padding: 28px 22px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+====================================================== -->
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+
+    <div class="container">
+
+
+        <!-- ONLY LOGO -->
+
+        <a
+            class="navbar-brand"
+            href="index.html">
+
+            <img
+                src="./Pictures/logo.png.jpg"
+                alt="State Life Logo"
+                class="only-logo">
+
+        </a>
+
+
+        <!-- MOBILE BUTTON -->
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <!-- MENU -->
+
+        <div
+            class="collapse navbar-collapse"
+            id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        HOME
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="about.html">
+
+                        ABOUT
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="plans.html">
+
+                        PLANS
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="services.html">
+
+                        SERVICES
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="gallery.html">
+
+                        GALLERY
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="contact.html">
+
+                        CONTACT
+
+                    </a>
+
+                </li>
+
+
+                <!-- WHATSAPP -->
+
+                <li class="nav-item ms-lg-2">
+
+                    <a
+                        href="https://wa.me/923331232706"
+                        target="_blank"
+                        class="whatsapp-nav-btn">
+
+                        <i
+                            class="fa-brands fa-whatsapp">
+                        </i>
+
+                        WhatsApp
+
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+====================================================== -->
+
+<section class="contact-hero">
+
+    <div class="container">
+
+        <h1>
+
+            Contact
+            <span>Us</span>
+
+        </h1>
+
+
+        <p>
+
+            We are here to help you choose
+            the right insurance and financial
+            solution for your future.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CONTACT SECTION
+====================================================== -->
+
+<section class="contact-section">
+
+    <div class="container">
+
+
+        <!-- TITLE -->
+
+        <div class="section-title">
+
+            <span>
+                GET IN TOUCH
+            </span>
+
+
+            <h2>
+                We're Here For You
+            </h2>
+
+
+            <p>
+                Have a question?
+                Our team is ready to assist you.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CONTACT CARDS
+        ================================================== -->
+
+        <div class="row g-4">
+
+
+            <!-- PHONE -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i
+                            class="fa-solid fa-phone">
+                        </i>
+
+                    </div>
+
+
+                    <h4>
+                        Call Us
+                    </h4>
+
+
+                    <p>
+
+                        Speak directly with Finance insurance Adviser
+
+                    </p>
+
+
+                    <p class="mt-2 fw-bold">
+
+                        +92 333 1232706
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- WHATSAPP -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i
+                            class="fa-brands fa-whatsapp">
+                        </i>
+
+                    </div>
+
+
+                    <h4>
+                        WhatsApp
+                    </h4>
+
+
+                    <p>
+
+                        Contact us instantly through
+                        WhatsApp for quick assistance.
+
+                    </p>
+
+
+                    <a
+                        href="https://wa.me/923331232706"
+                        target="_blank"
+                        class="whatsapp-contact">
+
+                        <i
+                            class="fa-brands fa-whatsapp">
+                        </i>
+
+                        Chat Now
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- EMAIL -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="contact-card">
+
+
+                    <div class="contact-icon">
+
+                        <i
+                            class="fa-solid fa-envelope">
+                        </i>
+
+                    </div>
+
+
+                    <h4>
+                        Email Us
+                    </h4>
+
+
+                    <p>
+
+                        Send us your questions
+                        and we'll get back to you.
+
+                    </p>
+
+
+                    <p class="mt-2 fw-bold">
+                        Hasanabrostatelifehyd@gmail.com
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             FORM + OFFICE
+        ================================================== -->
+
+        <div class="row g-4 mt-5">
+
+
+            <!-- FORM -->
+
+            <div class="col-lg-7">
+
+                <div class="contact-form-box">
+
+
+                    <h3>
+                        Send Us a Message
+                    </h3>
+
+
+                    <form>
+
+
+                        <div class="row g-3">
+
+
+                            <!-- NAME -->
+
+                            <div class="col-md-6">
+
+                                <label
+                                    class="form-label">
+
+                                    Full Name
+
+                                </label>
+
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    placeholder="Enter your name"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- PHONE -->
+
+                            <div class="col-md-6">
+
+                                <label
+                                    class="form-label">
+
+                                    Phone Number
+
+                                </label>
+
+
+                                <input
+                                    type="tel"
+                                    class="form-control"
+                                    placeholder="03XX XXXXXXX"
+                                    required>
+
+                            </div>
+
+
+
+                            <!-- EMAIL -->
+
+                            <div class="col-12">
+
+                                <label
+                                    class="form-label">
+
+                                    Email Address
+
+                                </label>
+
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    placeholder="Enter your email">
+
+                            </div>
+
+
+
+                            <!-- SERVICE -->
+
+                            <div class="col-12">
+
+                                <label
+                                    class="form-label">
+
+                                    Select Service
+
+                                </label>
+
+
+                                <select
+                                    class="form-select">
+
+
+                                    <option selected>
+
+                                        Choose a service
+
+                                    </option>
+
+
+                                    <option>
+                                        Life Insurance
+                                    </option>
+
+
+                                    <option>
+                                        Savings Plan
+                                    </option>
+
+
+                                    <option>
+                                        Investment Plan
+                                    </option>
+
+
+                                    <option>
+                                        Policy Information
+                                    </option>
+
+
+                                    <option>
+                                        General Inquiry
+                                    </option>
+
+
+                                </select>
+
+                            </div>
+
+
+
+                            <!-- MESSAGE -->
+
+                            <div class="col-12">
+
+                                <label
+                                    class="form-label">
+
+                                    Your Message
+
+                                </label>
+
+
+                                <textarea
+                                    class="form-control"
+                                    placeholder="Write your message here..."
+                                    required></textarea>
+
+                            </div>
+
+
+
+                            <!-- BUTTON -->
+
+                            <div class="col-12">
+
+                                <button
+                                    type="submit"
+                                    class="send-btn">
+
+                                    <i
+                                        class="fa-solid fa-paper-plane me-2">
+                                    </i>
+
+                                    Send Message
+
+                                </button>
+
+                            </div>
+
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- OFFICE INFO -->
+
+            <div class="col-lg-5">
+
+                <div class="office-box">
+
+
+                    <h3>
+                        Contact Information
+                    </h3>
+
+
+                    <!-- ADDRESS -->
+
+                    <div class="office-item">
+
+                        <i
+                            class="fa-solid fa-location-dot">
+                        </i>
+
+
+                        <div>
+
+                            <h6>
+                                Office Address
+                            </h6>
+
+
+                            <p>
+
+                                State Life Building,
+                                Hyderabad Zone, Pakistan.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- PHONE -->
+
+                    <div class="office-item">
+
+                        <i
+                            class="fa-solid fa-phone">
+                        </i>
+
+
+                        <div>
+
+                            <h6>
+                                Phone
+                            </h6>
+
+
+                            <p>
+                                +92 333 1232706
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="office-item">
+
+                        <i
+                            class="fa-solid fa-envelope">
+                        </i>
+
+
+                        <div>
+
+                            <h6>
+                                Email
+                            </h6>
+
+
+                            <p>
+                                Hasanabrostatelifehyd@gmail.com
+                            </p>
+
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- HOURS -->
+
+                    <div class="office-item">
+
+                        <i
+                            class="fa-solid fa-clock">
+                        </i>
+
+
+                        <div>
+
+                            <h6>
+                                Office Hours
+                            </h6>
+
+
+                            <p>
+
+                                Monday – Friday
+                                <br>
+
+                                9:00 AM – 5:00 PM
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- WHATSAPP -->
+
+                    <a
+                        href="https://wa.me/923331232706"
+                        target="_blank"
+                        class="whatsapp-contact">
+
+                        <i
+                            class="fa-brands fa-whatsapp">
+                        </i>
+
+                        WhatsApp Us
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================================
+             GOOGLE MAP
+        ================================================== -->
+
+        <div class="map-box">
+
+            <iframe
+
+                src="https://www.google.com/maps?q=State%20Life%20Building%20Hyderabad%20Pakistan&output=embed"
+
+                loading="lazy">
+
+            </iframe>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <h5>
+            State Life Insurance Corporation of Pakistan
+        </h5>
+
+
+        <p>
+            © 2026 All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     BOOTSTRAP JS
+====================================================== -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+</body>
+
+</html>

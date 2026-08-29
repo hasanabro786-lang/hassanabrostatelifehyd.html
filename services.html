@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services | State Life Insurance</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* ========================= */
+/* GLOBAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f8fd;
+    color:#17365d;
+}
+
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar{
+    min-height:78px;
+    background:linear-gradient(135deg,#052f68,#0867cf);
+    box-shadow:0 6px 25px rgba(0,0,0,.15);
+    padding:8px 5%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar-brand{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#fff !important;
+    font-weight:700;
+}
+
+.navbar-brand img{
+    width:52px;
+    height:52px;
+    background:#fff;
+    padding:4px;
+    border-radius:50%;
+    object-fit:contain;
+}
+
+.brand-text{
+    line-height:1.1;
+}
+
+.brand-text small{
+    display:block;
+    font-size:9px;
+    font-weight:400;
+    letter-spacing:1px;
+    margin-top:3px;
+}
+
+.navbar-nav{
+    gap:5px;
+}
+
+.nav-link{
+    color:#fff !important;
+    font-size:14px;
+    font-weight:600;
+    padding:11px 15px !important;
+    border-radius:7px;
+    transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    background:rgba(255,255,255,.15);
+    color:#ffd35c !important;
+}
+
+.whatsapp-btn{
+    background:#25d366;
+    color:#fff !important;
+    border-radius:50px;
+    padding:10px 18px !important;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d;
+}
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.service-banner{
+    min-height:380px;
+    position:relative;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(3,47,105,.94),
+        rgba(0,94,195,.86)
+    ),
+    url("images/services-banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    overflow:hidden;
+}
+
+
+/* Decorative circles */
+
+.service-banner::before{
+    content:"";
+    position:absolute;
+    width:420px;
+    height:420px;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:50%;
+    top:-220px;
+    right:-100px;
+}
+
+.service-banner::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    border:1px solid rgba(255,211,92,.14);
+    border-radius:50%;
+    bottom:-200px;
+    left:-100px;
+}
+
+
+.banner-content{
+    position:relative;
+    z-index:2;
+    color:#fff;
+    padding:50px 15px;
+}
+
+.banner-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    color:#ffd35c;
+
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:3px;
+
+    border:1px solid rgba(255,255,255,.25);
+    background:rgba(255,255,255,.08);
+
+    padding:9px 18px;
+    border-radius:50px;
+
+    backdrop-filter:blur(8px);
+}
+
+.service-banner h1{
+    font-size:56px;
+    font-weight:800;
+    margin:18px 0 10px;
+}
+
+.service-banner h1 span{
+    color:#ffd35c;
+}
+
+.service-banner p{
+    font-size:18px;
+    color:#e4f0ff;
+    margin:0;
+}
+
+
+/* ========================= */
+/* SERVICES SECTION */
+/* ========================= */
+
+.services-section{
+    padding:85px 20px;
+    background:
+    linear-gradient(
+        180deg,
+        #f4f9ff,
+        #ffffff
+    );
+}
+
+
+/* Heading */
+
+.section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-heading .small-title{
+    color:#c79b32;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.section-heading h2{
+    color:#07336b;
+    font-size:40px;
+    font-weight:700;
+    margin:12px 0;
+}
+
+.section-heading h2 span{
+    color:#c79b32;
+}
+
+.section-heading p{
+    color:#718196;
+    font-size:15px;
+}
+
+
+/* ========================= */
+/* SERVICE CARD */
+/* ========================= */
+
+.service-card{
+    height:100%;
+    background:#fff;
+
+    border-radius:24px;
+
+    padding:42px 30px;
+
+    text-align:center;
+
+    border:1px solid #e1eaf3;
+
+    box-shadow:0 12px 35px rgba(0,40,90,.08);
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.45s ease;
+}
+
+
+/* Top line */
+
+.service-card::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:0;
+    height:5px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #0057b8,
+        #c79b32
+    );
+
+    transition:.5s;
+}
+
+.service-card:hover::before{
+    width:100%;
+}
+
+
+/* Hover */
+
+.service-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 50px rgba(0,55,120,.17);
+}
+
+
+/* ========================= */
+/* ICON */
+/* ========================= */
+
+.service-icon{
+    width:90px;
+    height:90px;
+
+    margin:0 auto 25px;
+
+    border-radius:24px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0759b5,
+        #087de8
+    );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#fff;
+
+    font-size:34px;
+
+    box-shadow:
+    0 12px 25px rgba(0,87,184,.25);
+
+    transition:.5s;
+}
+
+.service-card:hover .service-icon{
+    transform:translateY(-5px) rotateY(360deg);
+    background:
+    linear-gradient(
+        135deg,
+        #c79b32,
+        #e2b84f
+    );
+}
+
+
+/* ========================= */
+/* CARD CONTENT */
+/* ========================= */
+
+.service-card h3{
+    color:#07336b;
+    font-size:23px;
+    font-weight:700;
+    margin-bottom:15px;
+
+    transition:.3s;
+}
+
+.service-card:hover h3{
+    color:#0867cf;
+}
+
+.service-card p{
+    color:#68788c;
+    font-size:15px;
+    line-height:1.8;
+
+    min-height:85px;
+
+    margin-bottom:28px;
+}
+
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+.service-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    min-width:170px;
+
+    padding:13px 25px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #07336b,
+        #0068d7
+    );
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-size:14px;
+    font-weight:700;
+
+    box-shadow:0 8px 20px rgba(0,70,150,.18);
+
+    transition:.35s;
+}
+
+.service-btn i{
+    transition:.3s;
+}
+
+.service-btn:hover{
+    color:#07336b;
+
+    background:
+    linear-gradient(
+        135deg,
+        #c79b32,
+        #e1b84f
+    );
+
+    transform:translateY(-3px);
+}
+
+.service-btn:hover i{
+    transform:translateX(5px);
+}
+
+
+/* ========================= */
+/* CTA */
+/* ========================= */
+
+.services-cta{
+    margin-top:70px;
+
+    padding:65px 25px;
+
+    text-align:center;
+
+    border-radius:28px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #052d62,
+        #0870d5
+    );
+
+    color:#fff;
+
+    position:relative;
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,50,110,.18);
+}
+
+.services-cta h2{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.services-cta h2 span{
+    color:#ffd35c;
+}
+
+.services-cta p{
+    color:#dcecff;
+    margin-bottom:25px;
+}
+
+.cta-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    background:#fff;
+    color:#07336b;
+
+    padding:14px 30px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    transition:.35s;
+}
+
+.cta-btn:hover{
+    background:#ffd35c;
+    color:#07336b;
+    transform:translateY(-3px);
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.main-footer{
+    background:#031d40;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.footer-logo img{
+    width:65px;
+    height:65px;
+
+    background:#fff;
+    padding:5px;
+
+    border-radius:50%;
+
+    object-fit:contain;
+
+    margin-bottom:12px;
+}
+
+.main-footer h4{
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.main-footer p{
+    color:#9eb6d1;
+    font-size:13px;
+}
+
+.footer-line{
+    width:80px;
+    height:2px;
+    background:#d5a536;
+    margin:20px auto;
+}
+
+.main-footer small{
+    color:#8299b3;
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:991px){
+
+    .navbar-nav{
+        background:#063b82;
+        padding:15px;
+        border-radius:0 0 15px 15px;
+    }
+
+    .whatsapp-btn{
+        text-align:center;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .service-banner{
+        min-height:320px;
+    }
+
+    .service-banner h1{
+        font-size:42px;
+    }
+
+    .service-banner p{
+        font-size:16px;
+    }
+
+    .section-heading h2{
+        font-size:32px;
+    }
+
+}
+
+
+@media(max-width:576px){
+
+    .service-banner h1{
+        font-size:34px;
+    }
+
+    .service-card{
+        padding:35px 22px;
+    }
+
+    .services-section{
+        padding:65px 15px;
+    }
+
+    .services-cta h2{
+        font-size:28px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<nav class="navbar navbar-expand-lg">
+
+    <div class="container-fluid">
+
+
+        <a class="navbar-brand" href="index.html">
+
+            <img src="./Pictures/logo.png.jpg"
+                 alt="State Life Logo">
+            
+            <div class="brand-text">
+
+                STATE LIFE
+
+                <small>
+                    INSURANCE CORPORATION
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse"
+             id="mainNavbar">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="index.html">
+                        HOME
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="about.html">
+                        ABOUT
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="plans.html">
+                        PLANS
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       href="services.html">
+                        SERVICES
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="gallery.html">
+                        GALLERY
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="contact.html">
+                        CONTACT
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+
+                    <a class="nav-link whatsapp-btn"
+                       href="https://wa.me/923001234567"
+                       target="_blank">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        WhatsApp
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section class="service-banner">
+
+    <div class="banner-content">
+
+        <div class="banner-badge">
+
+            <i class="fa-solid fa-shield-heart"></i>
+
+            STATE LIFE INSURANCE
+
+        </div>
+
+
+        <h1>
+            Our <span>Services</span>
+        </h1>
+
+
+        <p>
+            Fast, Secure & Reliable Insurance Services
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- SERVICES -->
+<!-- ========================= -->
+
+<section class="services-section">
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span class="small-title">
+                WE ARE HERE TO HELP
+            </span>
+
+            <h2>
+                Insurance <span>Services</span>
+            </h2>
+
+            <p>
+                Simple, transparent and reliable services
+                for your insurance needs.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- ========================= -->
+            <!-- INSTANT LOAN -->
+            <!-- ========================= -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-money-bill-transfer"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Instant Loan Service
+                    </h3>
+
+
+                    <p>
+                        Get quick loans against your eligible
+                        insurance policy through a simple,
+                        convenient and secure process.
+                    </p>
+
+
+                    <a href="#"
+                       class="service-btn">
+
+                        View Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- SURRENDER -->
+            <!-- ========================= -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-file-signature"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Policy Surrender
+                    </h3>
+
+
+                    <p>
+                        Get guidance through the policy surrender
+                        process and understand your eligible
+                        surrender value.
+                    </p>
+
+
+                    <a href="#"
+                       class="service-btn">
+
+                        View Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ========================= -->
+            <!-- MATURITY -->
+            <!-- ========================= -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+
+                        <i class="fa-solid fa-award"></i>
+
+                    </div>
+
+
+                    <h3>
+                        Maturity Service
+                    </h3>
+
+
+                    <p>
+                        Receive your eligible maturity amount
+                        with proper guidance, support and
+                        transparent service.
+                    </p>
+
+
+                    <a href="#"
+                       class="service-btn">
+
+                        View Details
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ========================= -->
+        <!-- CTA -->
+        <!-- ========================= -->
+
+        <div class="services-cta">
+
+            <h2>
+                Need <span>Assistance?</span>
+            </h2>
+
+            <p>
+                Our team is ready to help you choose the
+                right service for your insurance needs.
+            </p>
+
+            <a href="contact.html"
+               class="cta-btn">
+
+                Contact Us
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer class="main-footer">
+
+    <div class="footer-logo">
+
+        <img src="./Pictures/logo.png.jpg"
+             alt="State Life Logo">
+
+    </div>
+
+    <h4>
+        STATE LIFE INSURANCE
+    </h4>
+
+    <p>
+        Protecting lives. Securing futures.
+    </p>
+
+    <div class="footer-line"></div>
+
+    <small>
+        © 2026 State Life Insurance Corporation of Pakistan.
+        All Rights Reserved.
+    </small>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```

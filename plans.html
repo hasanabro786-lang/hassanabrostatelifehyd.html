@@ -1,0 +1,885 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>State Life Insurance | Our Plans</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f8fd;
+    color:#123;
+}
+
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar{
+    width:100%;
+    background:linear-gradient(135deg,#063b82,#075fc5);
+    padding:0 6%;
+    height:78px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+
+/* LOGO */
+
+.nav-logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#fff;
+    text-decoration:none;
+}
+
+.nav-logo img{
+    width:58px;
+    height:58px;
+    object-fit:contain;
+    background:#fff;
+    border-radius:50%;
+    padding:4px;
+}
+
+.logo-text{
+    font-size:20px;
+    font-weight:700;
+    line-height:1.1;
+}
+
+.logo-text small{
+    display:block;
+    font-size:10px;
+    font-weight:400;
+    letter-spacing:1px;
+    margin-top:3px;
+}
+
+
+/* NAV LINKS */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    padding:12px 17px;
+    border-radius:7px;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+    background:rgba(255,255,255,.16);
+    color:#ffd86b;
+}
+
+
+/* WHATSAPP */
+
+.whatsapp-btn{
+    background:#25D366 !important;
+    color:#fff !important;
+    border-radius:50px !important;
+    padding:11px 18px !important;
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.whatsapp-btn:hover{
+    background:#1ebe5d !important;
+    transform:translateY(-2px);
+}
+
+
+/* MOBILE MENU */
+
+.menu-toggle{
+    display:none;
+    color:#fff;
+    font-size:28px;
+    cursor:pointer;
+}
+
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+    min-height:280px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 20px;
+
+    background:
+    linear-gradient(
+        rgba(3,45,100,.85),
+        rgba(3,80,165,.85)
+    ),
+    url("images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    color:#fff;
+}
+
+.hero-content span{
+    color:#ffd35c;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:3px;
+}
+
+.hero-content h1{
+    font-size:44px;
+    margin:12px 0;
+}
+
+.hero-content h1 strong{
+    color:#ffd35c;
+}
+
+.hero-content p{
+    max-width:650px;
+    margin:auto;
+    line-height:1.7;
+    color:#e9f3ff;
+}
+
+
+/* ========================= */
+/* PLANS */
+/* ========================= */
+
+.plans-section{
+    padding:75px 20px;
+    background:
+    linear-gradient(135deg,#f7fbff,#eef5fc);
+}
+
+.plans-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+
+/* HEADING */
+
+.section-heading{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-heading .small-title{
+    display:inline-block;
+    color:#c79b32;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:3px;
+    margin-bottom:10px;
+}
+
+.section-heading h2{
+    font-size:40px;
+    color:#07336b;
+    margin-bottom:12px;
+}
+
+.section-heading h2 span{
+    color:#c79b32;
+}
+
+.section-heading p{
+    color:#68788c;
+    font-size:16px;
+}
+
+
+/* GRID */
+
+.plans-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+
+/* CARD */
+
+.plan-card{
+    background:#fff;
+    border-radius:24px;
+    overflow:hidden;
+    position:relative;
+    border:1px solid #e1eaf4;
+    box-shadow:0 12px 35px rgba(0,40,90,.09);
+    transition:all .45s ease;
+}
+
+.plan-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 55px rgba(0,45,100,.18);
+}
+
+
+/* TOP LINE */
+
+.plan-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:5px;
+    background:linear-gradient(90deg,#0057b8,#c79b32);
+    z-index:5;
+    transition:.5s;
+}
+
+.plan-card:hover::before{
+    width:100%;
+}
+
+
+/* IMAGE */
+
+.plan-image{
+    width:100%;
+    height:280px;
+    overflow:hidden;
+    position:relative;
+    background:#eaf2fa;
+}
+
+.plan-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:.6s;
+}
+
+.plan-card:hover .plan-image img{
+    transform:scale(1.08);
+}
+
+
+/* IMAGE OVERLAY */
+
+.plan-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        to top,
+        rgba(0,32,70,.55),
+        rgba(0,32,70,0)
+    );
+}
+
+
+/* CONTENT */
+
+.plan-content{
+    padding:38px 32px 35px;
+    text-align:center;
+}
+
+
+/* ICON */
+
+.plan-icon{
+    width:78px;
+    height:78px;
+    margin:-78px auto 20px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#0057b8,#087df0);
+    color:#fff;
+    border:6px solid #fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    position:relative;
+    z-index:5;
+    box-shadow:0 10px 25px rgba(0,87,184,.28);
+    transition:.6s;
+}
+
+.plan-card:hover .plan-icon{
+    transform:rotateY(360deg);
+}
+
+
+/* TITLE */
+
+.plan-content h3{
+    font-size:27px;
+    color:#07336b;
+    margin-bottom:15px;
+}
+
+.plan-content h3 span{
+    color:#c79b32;
+}
+
+
+/* DESCRIPTION */
+
+.plan-content p{
+    color:#68788c;
+    font-size:15.5px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+
+/* FEATURES */
+
+.plan-features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    text-align:left;
+    margin-bottom:28px;
+}
+
+.plan-feature{
+    color:#42556d;
+    font-size:14px;
+}
+
+.plan-feature i{
+    color:#c79b32;
+    margin-right:7px;
+}
+
+
+/* BUTTON */
+
+.plan-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+
+    min-width:190px;
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+        135deg,
+        #07336b,
+        #0068d7
+    );
+
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:700;
+
+    transition:.35s;
+    box-shadow:0 8px 20px rgba(0,70,150,.2);
+}
+
+.plan-btn i{
+    transition:.3s;
+}
+
+.plan-btn:hover{
+    background:linear-gradient(
+        135deg,
+        #c79b32,
+        #e1b84f
+    );
+
+    color:#07336b;
+    transform:translateY(-3px);
+}
+
+.plan-btn:hover i{
+    transform:translateX(6px);
+}
+
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+    background:#062b60;
+    color:#fff;
+    text-align:center;
+    padding:25px 15px;
+}
+
+footer p{
+    margin:0;
+    font-size:14px;
+}
+
+footer span{
+    color:#ffd35c;
+}
+
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        position:absolute;
+        top:78px;
+        left:0;
+        width:100%;
+        background:#063b82;
+        display:none;
+        flex-direction:column;
+        padding:20px;
+    }
+
+    .nav-links.show{
+        display:flex;
+    }
+
+    .nav-links a{
+        width:100%;
+        text-align:center;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+
+}
+
+
+@media(max-width:800px){
+
+    .plans-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-content h1{
+        font-size:36px;
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .navbar{
+        padding:0 20px;
+    }
+
+    .logo-text{
+        font-size:16px;
+    }
+
+    .nav-logo img{
+        width:50px;
+        height:50px;
+    }
+
+    .hero{
+        min-height:250px;
+    }
+
+    .hero-content h1{
+        font-size:31px;
+    }
+
+    .section-heading h2{
+        font-size:32px;
+    }
+
+    .plan-image{
+        height:240px;
+    }
+
+    .plan-content{
+        padding:35px 22px 30px;
+    }
+
+    .plan-content h3{
+        font-size:23px;
+    }
+
+    .plan-features{
+        grid-template-columns:1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="nav-logo">
+
+        <img src="./Pictures/logo.png.jpg" alt="State Life Logo">
+
+        <div class="logo-text">
+            STATE LIFE
+            <small>INSURANCE CORPORATION</small>
+        </div>
+
+    </a>
+
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html">
+                HOME
+            </a>
+        </li>
+
+        <li>
+            <a href="about.html">
+                ABOUT
+            </a>
+        </li>
+
+        <li>
+            <a href="plans.html" class="active">
+                PLANS
+            </a>
+        </li>
+
+        <li>
+            <a href="gallery.html">
+                GALLERY
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                CONTACT
+            </a>
+        </li>
+
+        <li>
+            <a
+            href="https://wa.me/923001234567"
+            target="_blank"
+            class="whatsapp-btn">
+
+                <i class="fa-brands fa-whatsapp"></i>
+                WhatsApp
+
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span>
+            STATE LIFE INSURANCE
+        </span>
+
+        <h1>
+            Secure Your <strong>Future</strong>
+        </h1>
+
+        <p>
+            Explore our carefully designed insurance,
+            savings and investment solutions for you
+            and your family.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- PLANS -->
+<!-- ========================= -->
+
+<section class="plans-section">
+
+    <div class="plans-container">
+
+
+        <div class="section-heading">
+
+            <span class="small-title">
+                PLAN YOUR FUTURE
+            </span>
+
+            <h2>
+                Our <span>Plans</span>
+            </h2>
+
+            <p>
+                Choose the right financial solution for
+                your protection, savings and future goals.
+            </p>
+
+        </div>
+
+
+        <div class="plans-grid">
+
+
+            <!-- LIFE INSURANCE -->
+
+            <div class="plan-card">
+
+                <div class="plan-image">
+
+                    <img
+                    src="./Pictures/posterpic.jpg"
+                    alt="Life Insurance and Savings">
+
+                </div>
+
+
+                <div class="plan-content">
+
+                    <div class="plan-icon">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+
+
+                    <h3>
+                        Life Insurance
+                        <span>& Savings</span>
+                    </h3>
+
+
+                    <p>
+                        Protect your loved ones while building
+                        financial security for the future with
+                        reliable life insurance and savings
+                        solutions.
+                    </p>
+
+
+                    <div class="plan-features">
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Life Protection
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Family Security
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Future Planning
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Structured Savings
+                        </div>
+
+                    </div>
+
+
+                    <a href="life-saving-plan.html"
+                       class="plan-btn">
+
+                        Explore Plans
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- INVESTMENT -->
+
+            <div class="plan-card">
+
+                <div class="plan-image">
+
+                    <img
+                    src="./Pictures/Investment.jpeg"
+                    alt="Investment and Savings">
+
+                </div>
+
+
+                <div class="plan-content">
+
+                    <div class="plan-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+
+
+                    <h3>
+                        Investment
+                        <span>& Savings</span>
+                    </h3>
+
+
+                    <p>
+                        Plan your finances with structured
+                        savings and investment-oriented solutions
+                        designed around your long-term goals.
+                    </p>
+
+
+                    <div class="plan-features">
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Long-Term Planning
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Goal Based Saving
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Financial Growth
+                        </div>
+
+                        <div class="plan-feature">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Future Security
+                        </div>
+
+                    </div>
+
+
+                    <a href="investment-plan.html"
+                       class="plan-btn">
+
+                        Explore Plans
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+    <p>
+        © 2026 <span>State Life Insurance</span>.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- ========================= -->
+<!-- JAVASCRIPT -->
+<!-- ========================= -->
+
+<script>
+
+function toggleMenu(){
+
+    document
+    .getElementById("navLinks")
+    .classList
+    .toggle("show");
+
+}
+
+</script>
+
+
+</body>
+</html>
